@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SpotMap</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="app">
+        <h1>SpotMap 🌿</h1>
+        <div id="map-container">
+            <img id="map" src="mapa.png" alt="Village Map">
+            <div class="pin" style="left: 30.43%; top: 96.50%;" onclick="openSpot('covka')">📍</div>
+            <div class="pin" style="left: 34.27%; top: 64.27%;" onclick="openSpot('hala')">📍</div>
+            <div class="pin" style="left: 26.29%; top: 82.05%;" onclick="openSpot('lavka')">📍</div>
+            <div class="pin" style="left: 5.76%; top: 27.60%;" onclick="openSpot('ohniste')">📍</div>
+            <div class="pin" style="left: 13.15%; top: 32.78%;" onclick="openSpot('udirna')">📍</div>
+            <div class="pin" style="left: 81.39%; top: 33.15%;" onclick="openSpot('hriste')">📍</div>
+            <div class="pin" style="left: 39.00%; top: 64.83%;" onclick="openSpot('ostrov')">📍</div>
+            <div class="pin" style="left: 50.07%; top: 78.16%;" onclick="openSpot('sklep')">📍</div>
+            <div class="pin" style="left: 36.04%; top: 50.75%;" onclick="openSpot('hotovec')">📍</div>
+            <div class="pin" style="left: 82.87%; top: 95.57%;" onclick="openSpot('ovecky')">📍</div>
+            <div class="pin" style="left: 91.58%; top: 38.71%;" onclick="openSpot('panely')">📍</div>
+            <div class="pin" style="left: 26.74%; top: 24.63%;" onclick="openSpot('houpacky')">📍</div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+
+<div id="overlay" onclick="closeSpot()"></div>
+<div id="popup">
+    <button id="close-btn" onclick="closeSpot()">✕</button>
+    <h2 id="popup-name"></h2>
+    <p id="popup-info"></p>
+    <div id="popup-photos"></div>
+</div>
+
+</body>
+</html>
